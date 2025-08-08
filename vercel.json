@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/*.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "env": {
+    "RECAPTCHA_MIN_SCORE": "0.5"
+  }
+}

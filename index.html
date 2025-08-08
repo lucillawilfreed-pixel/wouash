@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wouash - Nettoyage Voiture à Domicile Tours | Nettoyage Intérieur & Complet Tours</title>
+  <meta name="description" content="Nettoyage voiture à Tours ✅ Service à domicile dans l'Indre-et-Loire ✅ Nettoyage intérieur Tours, nettoyage complet Tours, rénovation phares. Devis gratuit !" />
+  <meta name="keywords" content="nettoyage voiture tours, nettoyage intérieur tours, nettoyage complet tours, nettoyage automobile tours, service domicile tours, rénovation phares tours" />
+  <script>const RECAPTCHA_SITE_KEY='6Lcmk9oqAAAAANvuwli-W5NaMR0dx0q63OixKv-j';</script>
+  <script src="https://www.google.com/recaptcha/api.js?render=6Lcmk9oqAAAAANvuwli-W5NaMR0dx0q63OixKv-j" defer></script>
+  <style>
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;margin:0;color:#0f172a}
+    .container{max-width:1200px;margin:0 auto;padding:0 16px}
+    header{position:sticky;top:0;background:#fff;border-bottom:1px solid #e2e8f0;z-index:10}
+    .hero{padding:80px 0;background:linear-gradient(135deg,#0f172a,#1e293b);color:#fff;text-align:center}
+    .btn{display:inline-block;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:600}
+    .btn-primary{background:linear-gradient(135deg,#f97316,#fb923c);color:#fff}
+    .card{border:1px solid #e2e8f0;border-radius:12px;padding:24px;box-shadow:0 4px 12px rgba(0,0,0,.05);background:#fff}
+    .grid{display:grid;gap:16px}
+    .grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+    @media(max-width:900px){.grid-3{grid-template-columns:1fr}}
+    .total{background:#f97316;color:#fff;padding:16px;border-radius:10px;text-align:center;font-weight:700}
+    label{font-weight:600;margin:8px 0;display:block}
+    input,textarea{width:100%;padding:12px;border:1px solid #e2e8f0;border-radius:8px}
+    .option{border:1px solid #e2e8f0;border-radius:8px;padding:12px;cursor:pointer;text-align:center}
+    .option.selected{border-color:#f97316;background:#fff7ed}
+    .hidden{display:none}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;padding:12px 0">
+      <strong>WOUASH</strong>
+      <a class="btn btn-primary" href="#contact">Réserver</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1 style="margin:0 0 12px">Nettoyage voiture à domicile – Tours</h1>
+      <p style="opacity:.9;max-width:800px;margin:0 auto 20px">Intérieur, extérieur, complet – intervention dans toute l'Indre‑et‑Loire.</p>
+      <a href="#contact" class="btn btn-primary">Réserver maintenant</a>
+    </div>
+  </section>
+
+  <main class="container" style="padding:60px 0">
+    <h2 id="services" style="margin-bottom:20px">Nos Services</h2>
+    <div class="grid grid-3" style="margin-bottom:32px">
+      <div class="card">
+        <h3>Extérieur</h3><p>31,99€</p>
+        <button class="btn" onclick="selectService('exterieur',31.99)">Choisir</button>
+      </div>
+      <div class="card">
+        <h3>Intérieur</h3><p>49,99€</p>
+        <button class="btn" onclick="selectService('interieur',49.99)">Choisir</button>
+      </div>
+      <div class="card">
+        <h3>Complet</h3><p>79,99€</p>
+        <button class="btn" onclick="selectService('complet',79.99)">Choisir</button>
+      </div>
+    </div>
+
+    <h2 id="contact" style="margin:40px 0 16px">Réserver</h2>
+    <div class="card">
+      <form id="reservationForm">
+        <label>Nom et prénom *</label>
+        <input type="text" name="name" required placeholder="Votre nom complet" />
+        <label>Email *</label>
+        <input type="email" name="email" required placeholder="vous@exemple.fr" />
+        <label>Téléphone *</label>
+        <input type="tel" name="phone" required placeholder="06 XX XX XX XX" />
+        <label>Adresse du rendez-vous *</label>
+        <input type="text" name="address" required placeholder="Votre adresse en Indre-et-Loire" />
+
+        <label style="margin-top:16px">Services (sélection multiple)</label>
+        <div class="grid" id="servicesList" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+          <div class="option" onclick="toggleService('exterieur',31.99,this)">Extérieur<br><small>31,99€</small></div>
+          <div class="option" onclick="toggleService('interieur',49.99,this)">Intérieur<br><small>49,99€</small></div>
+          <div class="option" onclick="toggleService('complet',79.99,this)">Complet<br><small>79,99€</small></div>
+          <div class="option" onclick="toggleService('phares',59.99,this)">Rénovation phares<br><small>59,99€</small></div>
+        </div>
+
+        <label style="margin-top:16px">Type de véhicule *</label>
+        <div class="grid" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+          <div class="option" onclick="selectVehicle('citadine',0,this)">Citadine</div>
+          <div class="option" onclick="selectVehicle('suv',0,this)">SUV</div>
+          <div class="option" onclick="selectVehicle('monospace',10,this)">Monospace <small>+10€</small></div>
+          <div class="option" onclick="selectVehicle('utilitaire',15,this)">Utilitaire <small>+15€</small></div>
+        </div>
+
+        <div id="dogHairOption" class="hidden" style="margin:12px 0">
+          <label><input type="checkbox" id="dogHair" onchange="updatePrice()" /> 🐶 Extra poils de chien (+20€)</label>
+        </div>
+
+        <div class="total" id="totalPrice">Total estimé : 0,00€ + frais kilométriques</div>
+
+        <label>Date souhaitée</label>
+        <input type="date" name="date" id="date" />
+        <label>Message</label>
+        <textarea name="message" rows="4" placeholder="Informations complémentaires..."></textarea>
+
+        <!-- Honeypot -->
+        <input type="text" name="website" id="website" autocomplete="off" tabindex="-1" aria-hidden="true" class="hidden" />
+
+        <label style="margin-top:10px"><input type="checkbox" id="consent" required /> J’accepte d’être contacté (RGPD)</label>
+
+        <button class="btn btn-primary" type="submit" style="margin-top:16px">Envoyer la demande</button>
+      </form>
+    </div>
+  </main>
+
+  <script>
+    let selectedServices=[];let totalPrice=0;let dogHairExtra=false;let vehicleSupplement=0;let vehicleType=null;
+    document.addEventListener('DOMContentLoaded',()=>{
+      const t=new Date();t.setDate(t.getDate()+1);document.getElementById('date').min=t.toISOString().split('T')[0];
+    });
+    function selectService(type,price){const el=[...document.querySelectorAll('#servicesList .option')].find(x=>x.textContent.toLowerCase().includes(type));if(el&&!el.classList.contains('selected'))toggleService(type,price,el);document.getElementById('reservationForm').scrollIntoView({behavior:'smooth'})}
+    function toggleService(type,price,el){if(el.classList.contains('selected')){el.classList.remove('selected');selectedServices=selectedServices.filter(s=>s.type!==type)}else{el.classList.add('selected');selectedServices.push({type,price})}updateDogHair();updatePrice();}
+    function selectVehicle(type,supplement,el){document.querySelectorAll('main .option').forEach(o=>{if(o.parentElement.previousElementSibling && o.parentElement.previousElementSibling.textContent.includes('Type de véhicule')) o.classList.remove('selected')});el.classList.add('selected');vehicleSupplement=supplement;vehicleType=type;updatePrice();}
+    function updateDogHair(){const hasInterior=selectedServices.some(s=>s.type==='interieur'||s.type==='complet');const box=document.getElementById('dogHairOption');if(hasInterior){box.classList.remove('hidden')}else{box.classList.add('hidden');document.getElementById('dogHair').checked=false;dogHairExtra=false}}
+    function updatePrice(){dogHairExtra=document.getElementById('dogHair')?.checked||false;totalPrice=selectedServices.reduce((a,s)=>a+s.price,0)+vehicleSupplement+(dogHairExtra?20:0);document.getElementById('totalPrice').textContent=`Total estimé : ${totalPrice.toFixed(2)}€`+(vehicleSupplement||dogHairExtra?` (inclus: ${(vehicleSupplement?((vehicleType==='monospace'?'Monospace':'Utilitaire')+' +'+vehicleSupplement+'€'):'')}${vehicleSupplement&&dogHairExtra?', ':''}${dogHairExtra?'Poils de chien +20€':''})`:``)+` + frais kilométriques`;}
+
+    document.getElementById('reservationForm').addEventListener('submit',async(e)=>{
+      e.preventDefault();
+      if(selectedServices.length===0) return alert('Veuillez sélectionner au moins un service.');
+      if(!vehicleType) return alert('Veuillez sélectionner un type de véhicule.');
+      if(!document.getElementById('consent').checked) return alert('Merci d’accepter la politique de confidentialité.');
+      const fd=new FormData(e.target);
+      const payload={
+        name:fd.get('name'), email:fd.get('email'), phone:fd.get('phone'), address:fd.get('address'),
+        services:selectedServices, vehicle:vehicleType, vehicleSupplement, dogHair:dogHairExtra,
+        total:totalPrice, date:fd.get('date'), message:fd.get('message'), website:fd.get('website')
+      };
+      try{
+        const token=await grecaptcha.execute(RECAPTCHA_SITE_KEY,{action:'reservation'});
+        const r=await fetch('/api/reservation',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...payload,recaptcha:token,recaptcha_action:'reservation'})});
+        const data=await r.json(); if(!r.ok||!data.success) throw new Error(data.message||'Erreur serveur');
+        alert('Votre demande a bien été envoyée.'); e.target.reset(); selectedServices=[]; vehicleType=null; vehicleSupplement=0; dogHairExtra=false; updatePrice();
+        document.querySelectorAll('.option.selected').forEach(el=>el.classList.remove('selected'));
+      }catch(err){console.error(err); alert('Envoi impossible : '+err.message);}
+    });
+  </script>
+</body>
+</html>
